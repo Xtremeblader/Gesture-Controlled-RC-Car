@@ -1,6 +1,5 @@
 # Gesture-Controlled RC Car
 
-**Texas A&M University · CSCE 462 · Fall 2026**  
 Built by Anirudh Pradeep and Arman Singh
 
 Tilt your hand to drive forward, reverse, or turn. Return it to a neutral position to stop. We built a four-motor RC car that responds to a sensor glove so the driver can steer without gripping a controller or pressing buttons.
