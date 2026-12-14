@@ -1,5 +1,7 @@
 # Gesture-Controlled RC Car
 
+![Gesture-controlled RC car with its four-wheel chassis, sensor glove, and portable power bank](https://github.com/user-attachments/assets/d00e2cd4-041c-4f30-baa0-9fd57cf68215)
+
 Built by Anirudh Pradeep and Arman Singh
 
 Tilt your hand to drive forward, reverse, or turn. Return it to a neutral position to stop. We built a four-motor RC car that responds to a sensor glove so the driver can steer without gripping a controller or pressing buttons.
